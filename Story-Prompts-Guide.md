@@ -1,5 +1,3 @@
-# StoryWeaver: Story Prompts Guide
-
 This guide explains how to customize StoryWeaver's AI-generated stories by editing prompts, adding intermediate goals and story arcs, emulating specific author styles, and configuring better AI models.
 
 All prompt-related settings live in **`config.json`** and can be edited online via **Menu → Edit Config Online** or by hand on the device.
